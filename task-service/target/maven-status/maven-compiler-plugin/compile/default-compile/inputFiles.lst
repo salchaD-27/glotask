@@ -1,0 +1,15 @@
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/TaskServiceApplication.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/config/JwtAuthenticationFilter.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/config/JwtUtil.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/config/SecurityConfig.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/controller/TaskController.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/model/Priority.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/model/Task.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/model/TaskStatus.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/model/User.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/repository/TaskRepository.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/repository/UserRepository.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/service/TaskService.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/web/ForbiddenException.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/web/GlobalExceptionHandler.java
+/Users/salchad27/Desktop/PH/MP_MassiveProjects/MP4/glotask/task-service/src/main/java/com/glotask/taskservice/web/NotFoundException.java

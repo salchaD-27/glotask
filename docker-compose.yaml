@@ -1,0 +1,71 @@
+version: "3.9"
+
+services:
+
+  db:
+    image: postgres:15
+    container_name: glotask-db
+    environment:
+      POSTGRES_DB: glotask
+      POSTGRES_USER: salchad27
+      POSTGRES_PASSWORD: ""
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  task-service:
+    build: ./task-service
+    container_name: task-service
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/glotask
+      SPRING_DATASOURCE_USERNAME: salchad27
+      SPRING_DATASOURCE_PASSWORD:
+      SPRING_JPA_HIBERNATE_DDL_AUTO: update
+    ports:
+      - "8081:8081"
+    depends_on:
+      - db
+
+  auth-service:
+    build: ./auth-service
+    container_name: auth-service
+    environment:
+      DATABASE_URL: postgres://salchad27@localhost:5432/glotask
+    ports:
+      - "3001:3001"
+    depends_on:
+      - db
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - task-service
+      - auth-service
+
+volumes:
+  pgdata:
+
+
+
+
+# docker buildx build --platform linux/amd64 -t task-service:latest .
+
+# docker-compose up --build
+# --build ensures it rebuilds images.
+# You can scale containers if needed later (docker-compose up --scale frontend=2).
+
+# Check running containers:
+# docker ps
+
+# All services should now be accessible via:
+# Frontend → http://localhost:3000
+# Task-service API → http://localhost:8081/api/tasks
+# Auth-service API → http://localhost:3001/api/auth
+# PostgreSQL → localhost:5432

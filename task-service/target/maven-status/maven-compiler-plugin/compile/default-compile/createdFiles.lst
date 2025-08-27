@@ -1,0 +1,15 @@
+com/glotask/taskservice/web/NotFoundException.class
+com/glotask/taskservice/config/JwtUtil.class
+com/glotask/taskservice/model/User.class
+com/glotask/taskservice/config/JwtAuthenticationFilter.class
+com/glotask/taskservice/controller/TaskController.class
+com/glotask/taskservice/service/TaskService.class
+com/glotask/taskservice/model/TaskStatus.class
+com/glotask/taskservice/TaskServiceApplication.class
+com/glotask/taskservice/repository/TaskRepository.class
+com/glotask/taskservice/web/ForbiddenException.class
+com/glotask/taskservice/repository/UserRepository.class
+com/glotask/taskservice/config/SecurityConfig.class
+com/glotask/taskservice/model/Task.class
+com/glotask/taskservice/model/Priority.class
+com/glotask/taskservice/web/GlobalExceptionHandler.class
